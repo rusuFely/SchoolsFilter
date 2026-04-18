@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schools Filter</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <select id="cityFilter">
+        <option value="all">Toate orasele</option>
+        <option value="Chisinau">Chisinau</option>
+        <option value="Balti">Balti</option>
+        <option value="Tiraspol">Tiraspol</option>
+        <option value="Bender">Bender</option>
+        <option value="Ribnita">Ribnita</option>
+        <option value="Ungheni">Ungheni</option>
+        <option value="Cahul">Cahul</option>
+        <option value="Soroca">Soroca</option>
+        <option value="Orhei">Orhei</option>
+        <option value="Comrat">Comrat</option>
+    </select>
+
+    <select id="ratingFilter">
+        <option value="0">Toate ratingurile</option>
+        <option value="3.5">3.5+</option>
+        <option value="4.5">4.5+</option>
+    </select>
+
+    <input type="text" id="search" placeholder="Cauta scoala...">
+    <input type="text" id="addressFilter" placeholder="Filtreaza dupa adresa...">
+
+    <ul id="schoolList"></ul>
+</body>
+</html>
